@@ -1,0 +1,14 @@
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\bin\Debug\net10.0\C# - OO com Encapsulamento.exe
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\bin\Debug\net10.0\C# - OO com Encapsulamento.deps.json
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\bin\Debug\net10.0\C# - OO com Encapsulamento.runtimeconfig.json
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\bin\Debug\net10.0\C# - OO com Encapsulamento.dll
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\bin\Debug\net10.0\C# - OO com Encapsulamento.pdb
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\obj\Debug\net10.0\C# - OO com Encapsulamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\obj\Debug\net10.0\C# - OO com Encapsulamento.AssemblyInfoInputs.cache
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\obj\Debug\net10.0\C# - OO com Encapsulamento.AssemblyInfo.cs
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\obj\Debug\net10.0\C# - OO com Encapsulamento.csproj.CoreCompileInputs.cache
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\obj\Debug\net10.0\C# - OO com Encapsulamento.dll
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\obj\Debug\net10.0\refint\C# - OO com Encapsulamento.dll
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\obj\Debug\net10.0\C# - OO com Encapsulamento.pdb
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\obj\Debug\net10.0\C# - OO com Encapsulamento.genruntimeconfig.cache
+C:\Users\olive\Desktop\C# - OO com Encapsulamento\C# - OO com Encapsulamento\obj\Debug\net10.0\ref\C# - OO com Encapsulamento.dll
